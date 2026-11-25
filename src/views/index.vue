@@ -51,11 +51,11 @@
           <el-col :span="6">
             <h4>前端技术</h4>
             <ul>
-              <li>Vue</li>
-              <li>Vuex</li>
-              <li>Element-ui</li>
+              <li>Vue 3</li>
+              <li>Pinia</li>
+              <li>Element Plus</li>
               <li>Axios</li>
-              <li>Echarts</li>
+              <li>Sass</li>
               <li>Quill</li>
               <li>...</li>
             </ul>
@@ -74,7 +74,7 @@
           </template>
           <div class="body">
             <p>
-              <i class="el-icon-s-promotion"></i> 官网：<el-link
+              <el-icon><Promotion /></el-icon> 官网：<el-link
                 href="http://www.ruoyi.vip"
                 target="_blank"
                 >http://www.ruoyi.vip</el-link
@@ -87,13 +87,13 @@
               <s> 满128355254 </s> <s> 满179219821 </s> <s> 满158753145 </s> <a href="http://qm.qq.com/cgi-bin/qm/qr?_wv=1027&k=jR7HqTiLzuLocIH6aNNtTW3LlCV8UQ6d&authKey=GJZj%2Bnwmsvk6j%2FWrX7FKstAaRjgUC1WL%2F%2B8aVTaPbHX5wOimH5q9igaOSXP7cF9L&noverify=0&group_code=112869560" target="_blank">112869560</a>
             </p>
             <p>
-              <i class="el-icon-chat-dot-round"></i> 微信：<a
+              <el-icon><ChatDotRound /></el-icon> 微信：<a
                 href="javascript:;"
                 >/ *若依</a
               >
             </p>
             <p>
-              <i class="el-icon-money"></i> 支付宝：<a
+              <el-icon><Money /></el-icon> 支付宝：<a
                 href="javascript:;"
                 class="支付宝信息"
                 >/ *若依</a
