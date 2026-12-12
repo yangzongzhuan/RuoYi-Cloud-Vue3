@@ -110,6 +110,51 @@
             </div>
           </template>
           <el-collapse accordion>
+            <el-collapse-item title="v3.6.9 - 2026-12-12">
+              <ol>
+                <li>支持多sheet导出</li>
+                <li>删除用户头像校验地址</li>
+                <li>禁止html后缀文件上传</li>
+                <li>新增代码生成详情页功能</li>
+                <li>新增数据库异常全局提示</li>
+                <li>通知公告新增阅读用户&详细</li>
+                <li>用户密码支持自定义配置规则</li>
+                <li>数据权限注解支持自定义字段名</li>
+                <li>校验字典数据在同类型内是否唯一</li>
+                <li>限制修改菜单不能为自己或自己的子菜单</li>
+                <li>角色权限字符与菜单权限标识增加格式校验</li>
+                <li>升级jjwt到版本0.13.0</li>
+                <li>升级poi到最新版本6.0.0</li>
+                <li>升级minio到最新版本9.0.4</li>
+                <li>升级fastjson到最新版2.0.66</li>
+                <li>升级velocity到最新版本2.4.1</li>
+                <li>升级pagehelper到最新版4.1.1</li>
+                <li>升级springdoc到最新版本3.2.0</li>
+                <li>升级commons.io到最新版本2.22.0</li>
+                <li>升级dynamic-ds到最新版本4.6.0</li>
+                <li>升级mybatis-spring到最新版4.1.0</li>
+                <li>升级spring-boot到最新版本4.1.2</li>
+                <li>升级spring-cloud到最新版2025.1.4</li>
+                <li>升级spring-boot-admin到最新版4.1.5</li>
+                <li>用户注册功能开关校验</li>
+                <li>优化数据权限检查范围</li>
+                <li>优化字典注解验证提示</li>
+                <li>优化后端自定义xss校验注解实现</li>
+                <li>优化代码生成同步操作column_type没更新问题</li>
+                <li>代码生成支持表单布局选项</li>
+                <li>Excel添加导入图片支持</li>
+                <li>Excel添加字典数据转换支持</li>
+                <li>支持表格列显隐状态记忆</li>
+                <li>新增树分割组件TreePanel</li>
+                <li>新增标签页样式chrome风格</li>
+                <li>代码生成修改拖拽时显示手指样式</li>
+                <li>用户列表新增抽屉效果详细信息</li>
+                <li>新增Excel导入组件ExcelImportDialog</li>
+                <li>优化登录页暗黑模式下样式</li>
+                <li>升级Vue2.x/3.x/TypeScript版本前端依赖到最新</li>
+                <li>其他细节优化</li>
+              </ol>
+            </el-collapse-item>
             <el-collapse-item title="v3.6.8 - 2026-03-30">
               <ol>
                 <li>新增锁定屏幕功能</li>
